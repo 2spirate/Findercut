@@ -1,5 +1,9 @@
 # FinderCut
 
+https://github.com/user-attachments/assets/51506876-95bd-4f6e-bf40-fb92dfaa59a2
+
+*Voix de synthèse. Les fichiers et les fenêtres montrés sont fictifs.*
+
 Petite application macOS (barre des menus) qui apporte le comportement de Windows au Finder :
 
 - **⌘X** sur un ou plusieurs fichiers du Finder les marque comme « coupés » (un compteur apparaît à côté de l'icône ciseaux dans la barre des menus).
